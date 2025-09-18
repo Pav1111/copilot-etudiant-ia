@@ -1,0 +1,16 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Fichiers système
+__pycache__/
+*.pyc
+
+# Variables d'environnement
+.env
+
+# Cache Streamlit
+.streamlit/
+
+# Autres
+.DS_Store
